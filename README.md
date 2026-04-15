@@ -48,3 +48,4 @@ Mendix Developer & R&D Lead focused on building scalable low-code and full-stack
 ## 📫 Contact
 
 - LinkedIn: [www.linkedin.com/in/eda-ekincii](https://www.linkedin.com/in/eda-ekincii/)
+- Mail: edaaeknciii@gmail.com
